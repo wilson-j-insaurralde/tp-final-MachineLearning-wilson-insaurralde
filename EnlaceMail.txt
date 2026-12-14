@@ -1,0 +1,5 @@
+Comparto el cuaderno del proyecto, listo para ejecutar en Google Colab:
+
+Subí el cuaderno a Google Colab o abrilo desde tu entorno de trabajo.
+
+No hace falta descargar ni instalar nada para trabajar en Colab: abrilo y ejecutalo con Entorno de ejecución → Ejecutar todo.
